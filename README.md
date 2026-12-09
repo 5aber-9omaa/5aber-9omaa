@@ -125,18 +125,19 @@
 - Developing my skills toward becoming a professional AI Engineer.
 
 ---
-
 ## 💡 Developer Mindset
 
 <div align="center">
 
-**Learn. Build. Experiment. Improve. Repeat.**
+### Learn. Build. Experiment. Improve. Repeat.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Brain.png" width="70" alt="Brain"/>
+<h1>🧠</h1>
 
 *"The goal is not just to understand AI, but to build intelligent solutions with it."*
 
 </div>
+
+---
 
 ---
 
